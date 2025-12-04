@@ -1,0 +1,161 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Delicious — Recipes</title>
+  <link rel="stylesheet" href="{% static 'myapp/css/style.css' %}">
+</head>
+<body>
+  <div class="frame">
+    <header class="topbar">
+      <div class="menu-dots" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="site-title">Delicious</div>
+    </header>
+
+    <main class="container">
+      <nav class="header">
+        <div class="brand">
+          <div class="logo">Delicious.</div>
+          <div class="subtitle">Simple & tasty</div>
+        </div>
+
+        <ul class="navlinks">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Recipes</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <section class="categories-row">
+        <h2 class="cats-title">Categories</h2>
+        <button class="view-btn">View All Categories</button>
+      </section>
+
+      <div class="cats">
+        <div class="cat">
+          <div class="icon"><img src="breakfast.jpg" alt="breakfast"></div>
+          <span>Breakfast</span>
+        </div>
+        <div class="cat">
+          <div class="icon"><img src="vegan.jpg" alt="vegan"></div>
+          <span>Vegan</span>
+        </div>
+        <div class="cat">
+          <div class="icon"><img src="meat.jpg" alt="meat"></div>
+          <span>Meat</span>
+        </div>
+        <div class="cat">
+          <div class="icon"><img src="dessert.jpg" alt="dessert"></div>
+          <span>Dessert</span>
+        </div>
+        <div class="cat">
+          <div class="icon"><img src="lunch.jpg" alt="lunch"></div>
+          <span>Lunch</span>
+        </div>
+        <div class="cat">
+          <div class="icon"><img src="chocolatte.jpg" alt="chocolate"></div>
+          <span>Chocolate</span>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Simple and tasty recipes</h1>
+      <p class="lead">Yeni, dadlı və asan hazırlanan reseptlər — hər həftə yeni fikir və görüntü.</p>
+
+      <section class="grid">
+        <article class="card">
+          <div class="thumb" style="background-image:url('cheeseburger.jpg');"></div>
+          <div class="card-body">
+            <div class="badge">Snack</div>
+            <h3 class="card-title">Big and Juicy Wagyu Beef Cheeseburger</h3>
+            <div class="meta"><span>20 min</span><span>•</span><span>Snack</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background-image:url('salmon.jpg');"></div>
+          <div class="card-body">
+            <div class="badge">Fish</div>
+            <h3 class="card-title">Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+            <div class="meta"><span>30 min</span><span>•</span><span>Fish</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background-image:url('pancake.jpg');"></div>
+          <div class="card-body">
+            <div class="badge">Breakfast</div>
+            <h3 class="card-title">Strawberry Oatmeal Pancake with Honey Syrup</h3>
+            <div class="meta"><span>25 min</span><span>•</span><span>Breakfast</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background-image:url('salad.jpg');"></div>
+          <div class="card-body">
+            <div class="badge">Healthy</div>
+            <h3 class="card-title">Fresh and Healthy Mixed Mayonnaise Salad</h3>
+            <div class="meta"><span>30 min</span><span>•</span><span>Healthy</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background-image:url('chicken.jpg');"></div>
+          <div class="card-body">
+            <div class="badge">Meat</div>
+            <h3 class="card-title">Chicken Meatballs with Cream Cheese</h3>
+            <div class="meta"><span>30 min</span><span>•</span><span>Meat</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb" style="background-image:url('rice.jpg');"></div>
+          <div class="card-body">
+            <div class="badge">Snack</div>
+            <h3 class="card-title">The Best Easy One Pot Chicken and Rice</h3>
+            <div class="meta"><span>30 min</span><span>•</span><span>Snack</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="newsletter">
+        <div class="nl-left">
+          <h3>Deliciousness to your inbox</h3>
+          <p>Abunə ol və hər həftə yeni reseptləri birbaşa e-mailinə al.</p>
+          <div class="subscribe">
+            <input type="email" placeholder="Sənin e-mail ünvanın">
+            <button>Subscribe</button>
+          </div>
+        </div>
+        <div class="nl-right">
+          <img src="{% static 'myapp/images/breakfast.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/cheeseburger.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/chicken.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/chocolatte.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/dessert.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/lunch.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/meat.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/pancake.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/rice.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/salad.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/salmon.jpg' %}" alt="Foto">
+          <img src="{% static 'myapp/images/vegan.jpg' %}" alt="Foto">
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="brand-sm">Delicious.</div>
+        <div class="footer-links">
+          <a href="#">Recipes</a>
+          <a href="#">Blog</a>
+          <a href="#">Contact</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
